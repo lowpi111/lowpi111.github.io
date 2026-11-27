@@ -1,11 +1,3 @@
-google.com, pub-5533854580432370, RESELLER, f08c47fec0942fa0
-improvedigital.com, 2031, RESELLER
-uis.mobfox.com, 165, RESELLER
-hyperad.tech, 215, RESELLER
-yandex.com, 325468091, DIRECT
-betweendigital.com, 43554, RESELLER
-Contextweb.com, 562899, RESELLER, 89ff185a4c4e857c
-hyperad.tech, 150, RESELLER
 e-planning.net, 2f3a04630ba9ba3f, RESELLER, c1ba615865ed87b2
 pubmatic.com, 165157, RESELLER, 5d62403b186f2ace
 rubiconproject.com, 27842, RESELLER, 0bfd66d529a55807
@@ -17,6 +9,7 @@ rubiconproject.com, 17476, RESELLER, 0bfd66d529a55807
 pubmatic.com, 167514, RESELLER, 5d62403b186f2ace
 themediagrid.com, A8X5S7, RESELLER, 35d5010d7789b49d
 smilewanted.com, 5740, RESELLER
+yandex.com, 325468091, DIRECT
 adform.com, 2671, RESELLER
 triplelift.com, 14594, RESELLER, 6c33edb13117fd86
 media.net, 8CUUQ286L, RESELLER, 818f58666cabc936
